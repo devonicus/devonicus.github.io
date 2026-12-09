@@ -1,0 +1,10 @@
+<!doctype html><meta name="robots" content="noindex"><title>upload</title>
+<script>
+// Temporary: hands Math Rivals 1.2 store screenshots to the App Store Connect tab, then gets removed.
+const FILES = ["1-r3-1-duel.png","2-r3-2-combo.png","3-r3-3-win.png","4-r3-4-vs.png"];
+(async () => {
+  const out = [];
+  for (const f of FILES) out.push({ name: f, buf: await fetch(f).then(r => r.arrayBuffer()) });
+  parent.postMessage({ kind: "mr12-files", files: out }, "https://appstoreconnect.apple.com", out.map(o => o.buf));
+})();
+</script>
