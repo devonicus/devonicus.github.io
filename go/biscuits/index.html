@@ -23,8 +23,8 @@
   <script src="/go/count.js"></script>
   <script>
     // straight to the store on a phone; desktops see the buttons.
-    // Live on Google Play; not on the App Store yet (set IOS_LIVE = true once it is).
-    var IOS_LIVE = false;
+    // Live on Google Play and the App Store (since 23 Dec 2026).
+    var IOS_LIVE = true;
     (function () {
       var ua = navigator.userAgent || "";
       var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
